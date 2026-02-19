@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pokémon AI Battle</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>🔥 Pokémon AI • ML • DL Battle Arena 🔥</h1>
+
+    <form method="POST">
+        <input name="pokemon1" placeholder="First Pokémon" required>
+        <input name="pokemon2" placeholder="Second Pokémon" required>
+        <button type="submit">Battle!</button>
+    </form>
+
+    {% if battle %}
+        <h2>{{ battle }}</h2>
+        <div class="images">
+            {% if img1 %}<img src="{{ img1 }}">{% endif %}
+            {% if img2 %}<img src="{{ img2 }}">{% endif %}
+        </div>
+    {% endif %}
+</body>
+</html>

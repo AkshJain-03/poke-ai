@@ -1,0 +1,16 @@
+body {
+    font-family: Arial;
+    background: #111;
+    color: #fff;
+    text-align: center;
+}
+
+input, button {
+    padding: 10px;
+    margin: 10px;
+}
+
+.images img {
+    width: 200px;
+    margin: 20px;
+}
